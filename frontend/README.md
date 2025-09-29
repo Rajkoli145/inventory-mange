@@ -1,98 +1,92 @@
-# Inventory Forecasting - Frontend
+# Frontend - Inventory Forecasting Application
 
-This is the frontend application for the Inventory Forecasting system built with vanilla HTML, CSS, and JavaScript.
+This is the frontend client-side application for the Inventory Forecasting Web Application.
 
-## Features
-
-- **Dashboard**: Real-time inventory statistics and charts
-- **Products Management**: Add, edit, and manage product inventory
-- **Sales Tracking**: Record and monitor sales transactions
-- **Reports**: Generate comprehensive inventory and sales reports
-- **Forecasting**: Predict future inventory needs
-- **Multi-user Support**: User-specific data isolation
-
-## Technology Stack
-
-- **HTML5**: Semantic markup
-- **CSS3**: Modern styling with Grid and Flexbox
-- **JavaScript (ES6+)**: Interactive functionality
-- **Firebase**: Authentication and Firestore database
-- **Chart.js**: Data visualization
-- **Font Awesome**: Icons
-- **Inter Font**: Typography
-
-## Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
-
-- Python 3.x (for local development server)
-- Modern web browser
-- Firebase project configured
+- Node.js (v16 or higher)
+- Python 3 (for local development server)
 
 ### Installation
+```bash
+npm install
+```
 
-1. Navigate to the frontend directory:
-   ```bash
-   cd frontend
-   ```
+### Development
+```bash
+# Start development server on port 3000
+npm run dev
 
-2. Start the development server:
-   ```bash
-   npm start
-   # or
-   python3 -m http.server 3000
-   ```
+# Start production server on port 8080
+npm start
 
-3. Open your browser and navigate to:
-   ```
-   http://localhost:3000
-   ```
+# Alternative server on port 9000
+npm run serve
+```
 
-## File Structure
+## 📁 Structure
 
 ```
 frontend/
-├── index.html              # Login/Landing page
+├── index.html              # Login page
 ├── dashboard.html          # Main dashboard
 ├── products.html           # Product management
-├── sales.html             # Sales tracking
+├── sales.html             # Sales management
+├── forecast.html          # Demand forecasting
 ├── reports.html           # Reports and analytics
-├── forecast.html          # Inventory forecasting
-├── register.html          # User registration
 ├── js/                    # JavaScript modules
-│   ├── firebase-config.js # Firebase configuration
-│   ├── user-context.js    # User authentication
+│   ├── auth.js            # Authentication logic
 │   ├── dashboard.js       # Dashboard functionality
 │   ├── products.js        # Product management
-│   ├── sales.js          # Sales tracking
-│   ├── reports.js        # Reports generation
-│   └── forecast.js       # Forecasting algorithms
-├── styles/
-│   └── main.css          # Main stylesheet
-└── package.json          # Project configuration
+│   ├── sales.js           # Sales management
+│   ├── forecasting.js     # Forecasting algorithms
+│   └── ...               # Other modules
+└── styles/
+    └── main.css           # Main stylesheet
 ```
 
-## Configuration
+## 🔧 Features
 
-1. Update Firebase configuration in `js/firebase-config.js`
-2. Ensure Firestore security rules are properly configured
-3. Set up authentication providers in Firebase Console
+- **Responsive Design**: Works on desktop, tablet, and mobile
+- **Real-time Dashboard**: Live inventory statistics and charts
+- **Product Management**: CRUD operations for products
+- **Sales Tracking**: Record and track sales transactions
+- **Demand Forecasting**: Predict future inventory needs
+- **Reports & Analytics**: Generate detailed reports
+- **User Authentication**: Secure login system
 
-## Currency
+## 🎨 Styling
 
-The application uses Indian Rupees (₹) as the primary currency. All prices and calculations are in INR.
+The application uses a clean, professional light theme with:
+- White backgrounds
+- Standard color scheme
+- Responsive grid layouts
+- Interactive charts using Chart.js
+- Font Awesome icons
 
-## Browser Support
+## 🔗 Dependencies
 
-- Chrome 80+
-- Firefox 75+
-- Safari 13+
-- Edge 80+
+- **Chart.js**: For data visualization
+- **Firebase**: For authentication and database
+- **Font Awesome**: For icons
 
-## Development
+## 📱 Browser Support
 
-For development, you can use any static file server. The included npm scripts provide convenient options:
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-- `npm start`: Start server on port 3000
-- `npm run dev`: Start server on port 8080
-- `npm run serve`: Start server on default port (8000)
+## 🚀 Deployment
+
+The frontend can be deployed to:
+- Firebase Hosting
+- Netlify
+- Vercel
+- Any static hosting service
+
+```bash
+# Deploy to Firebase (from backend directory)
+cd ../backend && npm run deploy:hosting
+```
