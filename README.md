@@ -1,47 +1,43 @@
-# Inventory Forecasting Web Application
+# Inventory Forecasting Application
 
-A comprehensive inventory management and demand forecasting system built with HTML, CSS, JavaScript, and Firebase.
+A comprehensive web-based inventory management and forecasting system built with HTML, CSS, JavaScript, and Firebase. This application helps businesses track inventory, record sales, and predict future inventory needs with intelligent forecasting algorithms.
+
+## Project Structure
+
+```
+inventory-forecasting/
+├── frontend/              # Client-side application
+│   ├── *.html            # HTML pages
+│   ├── js/               # JavaScript modules
+│   ├── styles/           # CSS stylesheets
+│   ├── package.json      # Frontend dependencies
+│   └── README.md         # Frontend documentation
+├── backend/              # Server-side configuration
+│   ├── firebase.json     # Firebase configuration
+│   ├── firestore.rules   # Database security rules
+│   ├── package.json      # Backend dependencies
+│   └── README.md         # Backend documentation
+├── README.md             # Main project documentation
+└── .gitignore           # Git ignore rules
+```
 
 ## Features
 
-### 🔐 Authentication
-- Admin login with Firebase Authentication
-- Demo credentials provided for testing
-- Secure session management
+### Core Functionality
+- **Real-time Dashboard**: Live inventory statistics, sales trends, and key performance indicators
+- **Product Management**: Add, edit, delete, and categorize products with stock level monitoring
+- **Sales Tracking**: Record sales transactions with automatic inventory updates
+- **Advanced Reporting**: Generate detailed reports with data visualization and export capabilities
+- **Inventory Forecasting**: Predict future inventory needs using historical sales data
+- **Multi-user Support**: Complete data isolation between different user accounts
 
-### 📊 Dashboard
-- Real-time inventory statistics
-- Sales overview and trends
-- Low stock alerts
-- Interactive charts and visualizations
-
-### 📦 Product Management
-- Add, edit, and delete products
-- Category-based organization
-- Stock level monitoring
-- Reorder level management
-
-### 💰 Sales Management
-- Record daily/weekly sales
-- Automatic inventory updates
-- Sales history and filtering
-- Revenue tracking
-
-### 🔮 Demand Forecasting
-- Moving Average algorithm
-- Linear Regression forecasting
-- Customizable forecast periods (7, 14, 30 days)
-- Restock recommendations
-- Stock-out risk analysis
-
-### 📈 Reports & Analytics
-- Sales performance reports
-- Inventory status reports
-- Export to CSV functionality
-- Print-friendly reports
-- Date range filtering
-
-## Tech Stack
+### Technical Features
+- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
+- **Real-time Updates**: Live data synchronization using Firebase Firestore
+- **Data Visualization**: Interactive charts and graphs using Chart.js
+- **Export Functionality**: Export reports to CSV format
+- **User Authentication**: Secure login system with Firebase Auth
+- **Data Persistence**: Cloud-based storage with offline capabilityack
 
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **Backend**: Firebase (Firestore Database + Authentication)
@@ -82,30 +78,42 @@ The application runs in demo mode by default, using localStorage for data persis
 4. Set `DEMO_MODE = false` in `firebase-config.js`
 5. Deploy to Firebase Hosting or any web server
 
-## File Structure
+## Quick Start
 
-```
-inventory-forecasting/
-├── index.html              # Login page
-├── dashboard.html          # Main dashboard
-├── products.html           # Product management
-├── sales.html             # Sales management
-├── forecast.html          # Demand forecasting
-├── reports.html           # Reports and analytics
-├── styles/
-│   └── main.css           # Main stylesheet
-├── js/
-│   ├── firebase-config.js  # Firebase configuration
-│   ├── auth.js            # Authentication logic
-│   ├── auth-check.js      # Auth state management
-│   ├── dashboard.js       # Dashboard functionality
-│   ├── products.js        # Product management
-│   ├── sales.js           # Sales management
-│   ├── forecasting.js     # Forecasting algorithms
-│   ├── forecast.js        # Forecast page logic
-│   └── reports.js         # Reports functionality
-└── README.md              # This file
-```
+### Frontend Development
+
+1. Navigate to the frontend directory:
+   ```bash
+   cd frontend
+   ```
+
+2. Start the development server:
+   ```bash
+   npm start
+   # or
+   python3 -m http.server 3000
+   ```
+
+3. Open your browser and go to `http://localhost:3000`
+
+### Backend Configuration
+
+1. Navigate to the backend directory:
+   ```bash
+   cd backend
+   ```
+
+2. Install Firebase CLI (if not already installed):
+   ```bash
+   npm install -g firebase-tools
+   ```
+
+3. Deploy Firebase configuration:
+   ```bash
+   firebase deploy
+   ```
+
+For detailed setup instructions, see the README files in the respective directories.
 
 ## Forecasting Algorithms
 

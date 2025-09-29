@@ -1,0 +1,28 @@
+{
+  "name": "inventory-forecasting-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Inventory Forecasting Application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server"
+  },
+  "keywords": [
+    "inventory",
+    "forecasting",
+    "dashboard",
+    "firebase",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "firebase": "^10.0.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "."
+  }
+}
